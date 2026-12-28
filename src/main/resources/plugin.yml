@@ -1,0 +1,11 @@
+name: BloodBlade
+version: 1.0.0
+main: ru.smp.bloodblade.BloodBladePlugin
+api-version: '1.21'
+commands:
+  bloodblade:
+    description: Ивент "Кровавый клинок"
+    usage: "/bloodblade <x> <y> <z> <время> | join | leave | stop | setreward"
+permissions:
+  bloodblade.admin:
+    default: op

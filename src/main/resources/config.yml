@@ -1,0 +1,5 @@
+arena-radius: 25          # радиус арены (10-40)
+arena-height: 9           # высота до потолка (6-20)
+min-players: 2
+keep-inventory: true      # true = участники не теряют вещи при смерти
+sudden-death-after: 600   # секунд боя, потом все начинают получать урон
