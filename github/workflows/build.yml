@@ -15,6 +15,6 @@ jobs:
       - run: mvn -B clean package
       - uses: actions/upload-artifact@v4
         with:
-          name: BloodEvent
-          path: target/BloodEvent-*.jar
+          name: BloodBlade
+          path: target/BloodBlade-*.jar
           if-no-files-found: error
